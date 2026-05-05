@@ -43,7 +43,7 @@ class CalculatorPage extends StatefulWidget {
     @override
     Widget build (BuildContext context){
       return Scaffold(
-        appBar: AppBar (title: Text('Calculadora do Terceirão'),),
+        appBar: AppBar (title: Text('Calculadora de Física'),),
         body: Padding (
           padding: const EdgeInsets.all(16),
           child: Column(
@@ -84,7 +84,7 @@ class CalculatorPage extends StatefulWidget {
                 },
               ),
               SizedBox(height: 16),
-              ElevatedButton(onPressed: calcular, child: Text('Calcular 🍯')
+              ElevatedButton(onPressed: calcular, child: Text('Calcular')
               ),
             ],
           )

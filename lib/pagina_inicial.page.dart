@@ -162,12 +162,12 @@ class IntroducaoFisica extends StatelessWidget {
                 ),
                 onPressed: () {
 
-                  Navigator.push(
-                    context,
-                    MaterialPageRoute(
-                      builder: (context) => PaginaFisica(),
-                    ),
-                  );
+                 Navigator.push(
+                  context,
+                 MaterialPageRoute(
+                 builder: (context) => EletromagnetismoPage(),
+                  ),
+                 );
                 },
                 child: const Text('Eletromagnetismo')
               ),
@@ -184,11 +184,11 @@ class IntroducaoFisica extends StatelessWidget {
                 onPressed: () {
 
                   Navigator.push(
-                    context,
-                    MaterialPageRoute(
-                      builder: (context) => EletrotasticaPage(),
-                    ),
-                  );
+                  context,
+                  MaterialPageRoute(
+                  builder: (context) => EletrostaticaPage(),
+                  ),
+                );
                 },
                 child: const Text('Eletrotástica')
               ),
@@ -268,11 +268,11 @@ class IntroducaoFisica extends StatelessWidget {
                 onPressed: () {
 
                   Navigator.push(
-                    context,
-                    MaterialPageRoute(
-                      builder: (context) => NucleoeParticulasPage(),
-                    ),
-                  );
+                  context,
+                  MaterialPageRoute(
+                  builder: (context) => NucleoParticulasPage(),
+                   ),
+                );
                 },
                 child: const Text('Física Nuclear e de Partículas')
               ),

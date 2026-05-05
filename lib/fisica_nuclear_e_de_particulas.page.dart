@@ -12,17 +12,17 @@ class FisicaApp extends StatelessWidget {
       theme: ThemeData(
         primarySwatch: Colors.blue,
       ),
-      home: NucleoeParticulasPage(),
+      home: NucleoParticulasPage(),
     );
   }
 }
 
-class NucleoeParticulasPage extends StatelessWidget {
+class NucleoParticulasPage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: Text('Introdução da Física Nuclear e de Partículas'),
+        title: Text('Física Nuclear e de Partículas'),
       ),
       body: SingleChildScrollView(
         padding: EdgeInsets.all(16),
@@ -31,67 +31,68 @@ class NucleoeParticulasPage extends StatelessWidget {
           children: [
             Text(
               'O que é Física Nuclear e de Partículas?',
-              style: TextStyle(fontSize: 24, fontWeight: FontWeight.bold),
+              style: TextStyle(fontSize: 22, fontWeight: FontWeight.bold),
             ),
-            SizedBox(height: 10),
+            SizedBox(height: 8),
             Text(
-              'A Física Nuclear estuda o núcleo atômico, decaimentos, fissão e fusão, enquanto a Física de Partículas investiga os constituintes fundamentais da matéria (quarks,'
-              'léptons) e suas interações.Ambas exploram forças fundamentais, como a força forte, com aplicações em medicina, energia e compreensão do universo.',
+              'A Física Nuclear estuda o núcleo atômico, incluindo decaimentos, fissão e fusão. '
+              'Já a Física de Partículas investiga os constituintes fundamentais da matéria, como quarks e léptons, '
+              'e as forças que atuam entre eles.',
               style: TextStyle(fontSize: 16),
             ),
-            SizedBox(height: 20),
+
+            SizedBox(height: 16),
 
             Text(
               'Física Nuclear',
               style: TextStyle(fontSize: 22, fontWeight: FontWeight.bold),
             ),
-            SizedBox(height: 10),
-            
-            itemTopico('Foco', 'Estrutura dos núcleos atômicos, prótons e nêutrons.'),
-            itemTopico('Fenômenos', 'Decaimentos radioativos, fissão e fusão nuclear.'),
-            itemTopico('Aplicações', 'Tratamentos médicos (radioterapia), novas fontes de energia, detectores de radiação.'),
-            SizedBox(height: 20),
+            SizedBox(height: 8),
 
+            Text('• Foco: estrutura dos núcleos atômicos (prótons e nêutrons).'),
+            Text('• Fenômenos: decaimento radioativo, fissão e fusão nuclear.'),
+            Text('• Aplicações: radioterapia, geração de energia e detectores de radiação.'),
 
-             Text(
-              'Física de Partículas Elementares',
-              style: TextStyle(fontSize: 22, fontWeight: FontWeight.bold),
-            ),
-            SizedBox(height: 10),
-
-            itemTopico('Foco', 'Partículas indivisíveis que formam a matéria.'),
-            itemTopico('Constituintes', 'Quarks, léptons e bósons (partículas mediadoras de força).'),
-            itemTopico('Ferramentas', 'Aceleradores de partículas para colidir subatômicos, permitindo entender as leis fundamentais da natureza. '),
-            SizedBox(height: 20),
-
-            
-
+            SizedBox(height: 16),
 
             Text(
-              'História e Importância:',
+              'Física de Partículas',
               style: TextStyle(fontSize: 22, fontWeight: FontWeight.bold),
             ),
-            SizedBox(height: 10),
+            SizedBox(height: 8),
+
+            Text('• Foco: partículas fundamentais da matéria.'),
+            Text('• Constituintes: quarks, léptons e bósons.'),
+            Text('• Ferramentas: aceleradores de partículas para estudar colisões subatômicas.'),
+
+            SizedBox(height: 16),
+
             Text(
-              'A mecânica é a área da física que estuda o movimento, repouso e equilíbrio de corpos sob a ação de forças, essencial para descrever o mundo físico.'
-              'Evoluiu da antiguidade, com ferramentas simples, até a formulação clássica de Newton (século XVII) e estudos de Galileu.'
-              'Sua importância reside em embasar a engenharia, desenvolvimento de máquinas, transportes e compreensão do cosmos.',
-              style: TextStyle(fontSize: 16),
+              'História e Importância',
+              style: TextStyle(fontSize: 22, fontWeight: FontWeight.bold),
+            ),
+            SizedBox(height: 8),
+
+            Text(
+              'Essas áreas se desenvolveram principalmente no século XX, com descobertas sobre a estrutura do átomo e partículas subatômicas. '
+              'São fundamentais para avanços na medicina, energia nuclear e compreensão do universo.',
+            ),
+
+            SizedBox(height: 20),
+
+            Center(
+              child: ElevatedButton(
+                onPressed: () {
+                  ScaffoldMessenger.of(context).showSnackBar(
+                    SnackBar(
+                      content: Text('Você está aprendendo Física Nuclear!'),
+                    ),
+                  );
+                },
+                child: Text('Testar conhecimento'),
+              ),
             ),
           ],
-        ),
-      ),
-    );
-  }
-
-  Widget itemTopico(String titulo, String descricao) {
-    return Padding(
-      padding: const EdgeInsets.symmetric(vertical: 6),
-      child: Card(
-        child: ListTile(
-          leading: Icon(Icons.science),
-          title: Text(titulo),
-          subtitle: Text(descricao),
         ),
       ),
     );
